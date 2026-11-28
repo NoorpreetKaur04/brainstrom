@@ -1,0 +1,30 @@
+# Maven build output & compiled classes
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper (if present)
+.mvn/wrapper/maven-wrapper.jar
+
+# VS Code & IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# Windows / macOS system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Spring Boot local properties / logs / secrets (if added later)
+*.log
+.env
+application-local.properties
+application-local.yml
